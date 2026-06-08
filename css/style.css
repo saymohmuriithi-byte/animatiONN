@@ -1,0 +1,53 @@
+body{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.main{
+    height: 100vh;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.red{
+    height: 30%;
+    width: 30%;
+    background-color:red;
+}
+
+.blue{
+    height: 30%;
+    width: 30%;
+    background-color:blue;
+}
+
+.container{
+    height: 100vh;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.aqua{
+    height: 30%;
+    width: 30%;
+    background-color: aqua;
+}
+
+.green{
+    height: 30%;
+    width: 30%;
+    background-color: green;
+}
+
+.animate__animated.animate__backInLeft{
+    --animate-duration: 4s;
+}
+
+.animate__animated.animate__backInRight{
+    --animate-duration: 4s;
+}
